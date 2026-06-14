@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Deepfake Guardian",
+  "version": "1.0.0",
+  "description": "Detects deepfake images on Telegram Web and helps report to cybercrime authorities",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "notifications",
+    "downloads"
+  ],
+  "host_permissions": [
+    "https://web.telegram.org/*",
+    "https://api.deepfakeguardian.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.telegram.org/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*"],
+      "matches": ["https://web.telegram.org/*"]
+    }
+  ]
+}

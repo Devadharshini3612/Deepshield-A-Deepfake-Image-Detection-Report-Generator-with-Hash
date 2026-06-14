@@ -1,0 +1,202 @@
+.complaints-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.complaints-header {
+  margin-bottom: 30px;
+}
+
+.complaints-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.subtitle {
+  color: #7f8c8d;
+  font-size: 16px;
+}
+
+.complaint-actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.complaint-info-box {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.complaint-info-box h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.complaint-info-box ol {
+  margin: 15px 0;
+  padding-left: 20px;
+}
+
+.complaint-info-box li {
+  margin: 8px 0;
+}
+
+.portal-links {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.portal-links a {
+  display: inline-block;
+  margin: 5px 10px 5px 0;
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.portal-links a:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.complaints-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.complaint-card {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+
+.complaint-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
+}
+
+.complaint-card.selected {
+  border-color: #667eea;
+  background: #f8f9ff;
+}
+
+.complaint-checkbox input {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.complaint-details {
+  flex: 1;
+}
+
+.complaint-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.case-id {
+  font-weight: 600;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.confidence-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.confidence-badge.high {
+  background: #fee;
+  color: #c00;
+}
+
+.confidence-badge.medium {
+  background: #ffeaa7;
+  color: #d63031;
+}
+
+.complaint-info-row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.info-item strong {
+  color: #2c3e50;
+  margin-right: 5px;
+}
+
+.complaint-actions-row {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-small {
+  padding: 8px 16px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-small:hover {
+  background: #5568d3;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #7f8c8d;
+  font-size: 18px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #7f8c8d;
+}
